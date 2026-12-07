@@ -68,7 +68,7 @@ THEMES = {
     },
 }
 
-st.set_page_config(page_title="Movie Recommender", page_icon="🎬", layout="wide")
+st.set_page_config(page_title="Narrative Movie Recommender", page_icon="🎬", layout="wide")
 
 # =============================
 # STATE + ROUTING
@@ -347,7 +347,7 @@ apply_theme(st.session_state.theme)
 # =============================
 # HEADER
 # =============================
-st.title("🎬 Movie Recommender")
+st.title("🎬 Narrative Movie Recommender")
 st.markdown(
     "<div class='small-muted'>Search by keyword → open movie → details + recommendations</div>",
     unsafe_allow_html=True,
